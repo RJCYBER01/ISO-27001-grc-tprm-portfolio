@@ -1,0 +1,6 @@
+Criteria_ID,Domain,Assessment_Criterion,Weight,Score_1_to_5,Weighted_Score,Evidence_Reviewed,Risk_Treatment_or_Action
+TPRM-01,Identity & Access,SSO (SAML/OIDC) & SCIM lifecycle provisioning support,5,4,20,Vendor Security Docs / IdP Config,Require Entra ID SSO + automated deprovisioning prior to go-live
+TPRM-02,AI & Data Privacy,Explicit opt-out from training public/foundation LLMs on customer data,5,4,20,DPA / AI Data Addendum,Verify zero-data-retention & no-training clause in contract
+TPRM-03,Assurance,Current SOC 2 Type II report & CUECs reviewed,4,4,16,SOC 2 Type II Report,Map Complementary User Entity Controls (CUECs) to internal controls
+TPRM-04,Sub-processors,Transparent sub-processor list & advance change notification,3,3,9,Sub-processor Registry,Monitor sub-processor updates quarterly
+TPRM-05,Data Protection,Encryption in transit (TLS 1.2+) and at rest (AES-256),4,5,20,Architecture & Encryption Specs,Confirm key management & certificate policies
